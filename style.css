@@ -1,0 +1,225 @@
+/* Custom Css Variables */
+:root {
+  --main-color: hsl(215, 46%, 27%);
+  --text-color: #fab866;
+  --bg: #fdfeff;
+  --text: #222222;
+  --header: #fff;
+  --modal: rgba(7, 7, 7, 0.6);
+  --card: #fff;
+  --border: #e2e8f0;
+  --radius: 12px;
+  --transition: 0.2s;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--header);
+  padding: 1rem 2rem;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo-container h1 {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.logo-container img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--text-color);
+}
+
+.toggle-theme button {
+  background: var(--text-color);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background var(--transition);
+}
+
+.toggle-theme button:hover {
+  background: var(--main-color);
+}
+
+/* Navigation (empty for now) */
+nav {
+  min-height: 2rem;
+  margin: 1rem 0;
+}
+
+/* styles for timeline */
+#timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Timeline Event Card */
+#timeline article {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(44,62,80,0.07);
+  padding: 1.5rem;
+  position: relative;
+  border-left: 6px solid var(--text-color);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+#timeline h2 {
+  margin: 0 0 0.5rem 0;
+  color: var(--main-color);
+  font-size: 1.25rem;
+}
+
+#timeline figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+#timeline img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  object-fit: cover;
+}
+
+#timeline figcaption {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+#timeline p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Placeholder for event markers (dots/labels) */
+#timeline article::before {
+  content: '';
+  position: absolute;
+  left: -18px;
+  top: 1.5rem;
+  width: 18px;
+  height: 18px;
+  background: var(--text-color);
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 2px var(--text-color);
+}
+
+/* Modal base styles */
+#modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--modal);
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+#modal.active {
+  display: flex;
+}
+
+#modal > * {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 2rem;
+  min-width: 300px;
+  max-width: 90vw;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}
+
+/* Mobile first responsiveness */
+
+/* mobile device <768px */
+@media (max-width: 767px) {
+  header {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+  #timeline {
+    padding: 0 0.5rem;
+    margin-inline: 1.5rem;
+  }
+  #timeline article {
+    padding: 1rem;
+  }
+  .logo-container h1 {
+    font-size: 1.1rem;
+  }
+  #timeline img {
+    max-width: 100%;
+  }
+}
+
+/* tablet (768–1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  #timeline {
+    max-width: 700px;
+  }
+  #timeline article {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  #timeline figure {
+    min-width: 180px;
+  }
+}
+
+/* desktop ≥1024px */
+@media (min-width: 1024px) {
+  #timeline {
+    max-width: 900px;
+  }
+  #timeline article {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2.5rem;
+  }
+  #timeline figure {
+    min-width: 220px;
+  }
+}
