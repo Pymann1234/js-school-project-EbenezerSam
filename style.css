@@ -1,0 +1,361 @@
+:root {
+  --main-color: hsl(215, 95%, 64%);
+  --text-color: #fab866;
+  --bg: #fdfeff;
+  --text: #222222;
+  --header: #fff;
+  --modal: rgba(7, 7, 7, 0.6);
+  --card: #fff;
+  --border: #e2e8f0;
+  --radius: 12px;
+  --transition: 0.2s;
+}
+
+/* Dark Theme */
+.dark-theme {
+  --bg: #1a202c;
+  --text: #f7fafc;
+  --header: #2d3748;
+  --modal: rgba(0, 0, 0, 0.8);
+  --card: #2d3748;
+  --border: #4a5568;
+  --text-color: #f6ad55;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--header);
+  padding: 1rem 2rem;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  transition: background 0.3s ease;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo-container h1 {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  margin: 0;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.logo-container img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--text-color);
+  transition: border-color 0.3s ease;
+}
+
+.toggle-theme button {
+  background: var(--text-color);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.toggle-theme button:hover {
+  background: var(--main-color);
+  transform: translateY(-2px);
+}
+
+#timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+#timeline article {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(44,62,80,0.07);
+  padding: 1.5rem;
+  position: relative;
+  border-left: 6px solid var(--text-color);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: all 0.3s ease;
+}
+
+#timeline article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+#timeline h2 {
+  margin: 0 0 0.5rem 0;
+  color: var(--main-color);
+  font-size: 1.25rem;
+  transition: color 0.3s ease;
+}
+
+#timeline figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+#timeline img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  object-fit: cover;
+  transition: border-color 0.3s ease;
+}
+
+#timeline figcaption {
+  font-size: 0.95rem;
+  color: #666;
+  transition: color 0.3s ease;
+}
+
+#timeline p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+#timeline article::before {
+  content: '';
+  position: absolute;
+  left: -18px;
+  top: 1.5rem;
+  width: 18px;
+  height: 18px;
+  background: var(--text-color);
+  border-radius: 50%;
+  border: 3px solid var(--card);
+  box-shadow: 0 0 0 2px var(--text-color);
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+#timeline article:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: -9px;
+  top: 2.5rem;
+  bottom: -2.5rem;
+  width: 2px;
+  background: var(--text-color);
+  opacity: 0.3;
+  transition: background 0.3s ease;
+}
+
+#modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--modal);
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+#modal.active {
+  display: flex;
+}
+
+#modal > * {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+  border: 1px solid var(--border);
+  animation: fadeIn 0.3s ease-out;
+  position: relative;
+  margin: 20px;
+}
+
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.modal-content img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--text);
+}
+
+.details-btn {
+  background: var(--text-color);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin-top: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.details-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+button:focus {
+  outline: 2px solid var(--text-color);
+  outline-offset: 2px;
+}
+
+/* Mobile First (up to 767px) */
+@media (max-width: 767px) {
+  header {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  #timeline {
+    padding: 0 0.5rem;
+    margin-inline: 1.5rem;
+  }
+  
+  #timeline article {
+    padding: 1rem;
+  }
+  
+  .logo-container h1 {
+    font-size: 1.1rem;
+  }
+  
+  #timeline img {
+    max-width: 100%;
+  }
+  
+  /* Modal specific mobile styles */
+  #modal > * {
+    padding: 1rem;
+    width: 95%;
+    margin: 10px;
+  }
+  
+  .modal-content h2 {
+    font-size: 1.2rem;
+  }
+  
+  .modal-content p {
+    font-size: 0.9rem;
+  }
+  
+  .modal-content img {
+    max-height: 200px;
+  }
+  
+  .modal-close {
+    top: 0.5rem;
+    right: 0.5rem;
+    font-size: 1.25rem;
+  }
+}
+
+/* Tablet (768px to 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  #timeline {
+    max-width: 700px;
+  }
+  
+  #timeline article {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  
+  #timeline figure {
+    min-width: 180px;
+  }
+  
+  /* Modal specific tablet styles */
+  #modal > * {
+    padding: 1.25rem;
+    width: 85%;
+  }
+  
+  .modal-content img {
+    max-height: 250px;
+  }
+}
+
+/* Desktop (1024px and wider screen) */
+@media (min-width: 1024px) {
+  #timeline {
+    max-width: 900px;
+  }
+  
+  #timeline article {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2.5rem;
+  }
+  
+  #timeline figure {
+    min-width: 220px;
+  }
+  
+  /* Modal specific desktop styles */
+  #modal > * {
+    padding: 1.5rem;
+    width: 80%;
+    max-width: 600px;
+  }
+  
+  .modal-content img {
+    max-height: 300px;
+  }
+}

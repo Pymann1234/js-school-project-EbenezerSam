@@ -1,11 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TimelineApp</title>
-</head>
-<body>
-    
-</body>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Header tag with logo and theme (light/dark modes button) -->
+    <header>
+      <div class="logo-container">
+        <h1>Timeline App</h1>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvU6yRKclEXQin5cGB7akTcFnNEJCv-ddbIw&s" alt="logo" id="logo" />
+      </div>
+      <div class="toggle-theme">
+        <button id="toggle-mode">Toggle Theme</button>
+      </div>
+    </header>
+
+    <!-- filters/placeholders (empty for now). -->
+    <nav></nav>
+
+    <main>
+      <section id="timeline">
+        <article>
+          <!-- Event Title -->
+          <h2>Event Title</h2>
+          <!-- Image Card Box -->
+          <figure>
+            <img src="example/image.jpg" alt="Description of image" />
+            <figcaption>Image Details</figcaption>
+          </figure>
+          <!-- Description of the event -->
+          <p>
+            Event description - Lorem ipsum dolor sit amet consectetur
+            adipisicing elit. Laudantium, nisi maiores! Earum!
+          </p>
+        </article>
+        <!-- This is for future Markers! -->
+      </section>
+    </main>
+
+    <div id="modal">
+      <!-- Future pop-ups coming here! -->
+    </div>
+    <script src="script.js"></script>
+  </body>
 </html>
