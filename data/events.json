@@ -1,0 +1,58 @@
+[
+  {
+    "year": 2020,
+    "title": "Massive Earthquake",
+    "description": "COVID-19 was declared a global pandemic by WHO.",
+    "imageURL": "https://images.unsplash.com/photo-1581059686229-de26e6ae5dc4?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "news"
+  },
+  {
+    "year": 2019,
+    "title": "Incredible Black Hole Image",
+    "description": "Scientists captured the image of a black hole.",
+    "imageURL": "https://images.unsplash.com/photo-1640984756059-7303641db7cd?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "science"
+  },
+  {
+    "year": 2018,
+    "title": "Robotic Breakthrough",
+    "description": "Scientist Create Robot That Can do various tasks.",
+    "imageURL": "https://images.unsplash.com/photo-1640367169401-534dec442631?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "tech"
+  },
+  {
+    "year": 2017,
+    "title": "Bitcoin Boom",
+    "description": "Bitcoin reached $20,000 for the first time.",
+    "imageURL": "https://images.unsplash.com/photo-1640161704729-cbe966a08476?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "finance"
+  },
+  {
+    "year": 2016,
+    "title": "Gta V Release",
+    "description": "A game took the world by storm.",
+    "imageURL": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "gaming"
+  },
+  {
+    "year": 2015,
+    "title": "Massive tornado hits Oklahoma",
+    "description": "Climate change was the main reason.",
+    "imageURL": "https://images.unsplash.com/photo-1527482937786-6608f6e14c15?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "environment"
+  },
+  {
+    "year": 2014,
+    "title": "Me too Movement",
+    "description": "A social movement and campaign against sexual harassment and assault.",
+    "imageURL": "https://images.unsplash.com/photo-1508225957744-04aa7ca4cfac?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "social"
+  },
+  {
+    "year": 2013,
+    "title": "World mourns Nelson Mandela",
+    "description": "Nelson Mandela died at his home in Johannesburg",
+    "imageURL": "https://images.unsplash.com/photo-1699119060375-9de92d173ac7?q=80&w=951&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "politics"
+  }
+]
